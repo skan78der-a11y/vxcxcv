@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plomberie à Lyon - Service d'urgence 24/7 | 04 78 92 15 33</title>
+    <link rel="stylesheet" href="index-DagRjCYG.css">
+    <meta name="description" content="Expert en plomberie à Lyon et Sèvres. Recherche de fuite, dégorgement, chauffe-eau. Service rapide 24/7. Devis gratuit. ☎ 04 78 92 15 33">
+    <meta property="og:title" content="Plomberie à Lyon - Service d'urgence 24/7 | 04 78 92 15 33">
+    <meta property="og:description" content="Expert en plomberie à Lyon. Recherche de fuite, dégorgement, chauffe-eau. Service rapide 24/7. Devis gratuit.">
+    <style>
+        :root {
+            --primary-color: #0f4c81;
+            --primary-hover: #083a61;
+            --secondary-color: #1a73b8;
+            --secondary-hover: #14578a;
+            --accent-color: #d97706;
+            --bg-gradient-from: #e6f2ff;
+            --bg-gradient-to: #cce5ff;
+            --text-dark: #1f2937;
+            --text-accent: #0f4c81;
+        }
+        
+        .bg-primary { background-color: var(--primary-color) !important; }
+        .bg-primary:hover { background-color: var(--primary-hover) !important; }
+        .bg-secondary { background-color: var(--secondary-color) !important; }
+        .bg-secondary:hover { background-color: var(--secondary-hover) !important; }
+        .text-primary { color: var(--primary-color) !important; }
+        .text-accent { color: var(--text-accent) !important; }
+        .border-primary { border-color: var(--primary-color) !important; }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--bg-gradient-from) 0%, var(--bg-gradient-to) 100%);
+        }
+        
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+        
+        button, a {
+            transition: all 0.2s ease;
+        }
+        
+        .service-icon {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .reviews-scroll {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding: 20px 0;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        .reviews-scroll::-webkit-scrollbar {
+            height: 8px;
+        }
+        
+        .reviews-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        .reviews-scroll::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 10px;
+        }
+        
+        .review-card {
+            min-width: 320px;
+            max-width: 320px;
+            scroll-snap-align: start;
+            flex-shrink: 0;
+        }
+        
+        .modal-overlay {
+            transition: opacity 0.3s ease;
+        }
+        
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-4px);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem !important;
+            }
+            h2 {
+                font-size: 1.75rem !important;
+            }
+            .review-card {
+                min-width: 80vw;
+                max-width: 80vw;
+            }
+            .hero-gradient {
+                padding-top: 3rem !important;
+                padding-bottom: 3rem !important;
+            }
+        }
+        
+        @media (min-width: 769px) and (max-width: 1024px) {
+            h1 {
+                font-size: 2.5rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="min-h-screen bg-white">
+            <!-- Header -->
+            <header class="bg-white shadow-lg sticky top-0 z-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center py-4">
+                        <div class="flex items-center">
+                            <img src="logo.png" alt="Artisan Plomberie" class="h-12 w-auto" onerror="this.src='1754035842-design-sans-titre-45.png'">
+                        </div>
+                        <nav class="hidden md:flex items-center space-x-8">
+                            <a href="#services" class="text-gray-700 hover:text-primary transition-colors duration-200">Nos Services</a>
+                            <a href="#avis" class="text-gray-700 hover:text-primary transition-colors duration-200">Avis Clients</a>
+                        </nav>
+                        <div class="flex items-center space-x-4">
+                            <button onclick="openPhoneModal()" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-primary-hover transition-colors duration-200 text-center shadow-lg">
+                                <div class="text-base font-bold">04 78 92 15 33</div>
+                                <div class="text-xs opacity-90">Appel gratuit</div>
+                            </button>
+                            <button class="md:hidden p-2 rounded-md text-gray-700 hover:text-primary transition-colors duration-200">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                    <line x1="4" x2="20" y1="12" y2="12"></line>
+                                    <line x1="4" x2="20" y1="6" y2="6"></line>
+                                    <line x1="4" x2="20" y1="18" y2="18"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <!-- Hero Section -->
+                <section class="relative hero-gradient py-16 lg:py-24">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                            <div class="text-center lg:text-left">
+                                <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                                    Plomberie à Lyon & Sèvres
+                                    <span class="block text-accent">Interventions Rapides 24/7</span>
+                                </h1>
+                                <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                                    Expert en plomberie à Lyon et Sèvres. Recherche de fuite, dégorgement, installation chauffe-eau, réparation, robinetterie. Service d'urgence disponible 24h/24.
+                                </p>
+                                
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+                                    <div class="flex items-center justify-center lg:justify-start space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <polyline points="12 6 12 12 16 14"></polyline>
+                                        </svg>
+                                        <span class="font-semibold">24h/24 - 7j/7</span>
+                                    </div>
+                                    <div class="flex items-center justify-center lg:justify-start space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                        <span class="font-semibold">Secteur Lyon</span>
+                                    </div>
+                                    <div class="flex items-center justify-center lg:justify-start space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M9 11l3 3L22 4"></path>
+                                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                        </svg>
+                                        <span class="font-semibold">Devis gratuit</span>
+                                    </div>
+                                </div>
+
+                                <div class="mt-8 flex flex-col sm:flex-row gap-6 text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span>Intervention en moins de 2h</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span>Plombiers certifiés et assurés</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span>Garantie sur tous nos travaux</span>
+                                    </div>
+                                </div>
+
+                                <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                    <button onclick="openQuoteModal()" class="bg-accent text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-orange-600 transition-colors duration-200 shadow-xl text-center">
+                                        Demander un devis gratuit
+                                    </button>
+                                    <button onclick="openPhoneModal()" class="bg-primary text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-primary-hover transition-colors duration-200 text-center shadow-xl">
+                                        04 78 92 15 33
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="relative">
+                                <div class="relative rounded-xl overflow-hidden shadow-xl">
+                                    <img src="bg.png" alt="Équipe RénoVision Pro" class="w-full h-auto object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Category Section - Besoin d'un plombier -->
+                <section class="py-16 bg-gray-50">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-12">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                                Besoin d'un plombier à Sèvres ?
+                            </h2>
+                            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                                Intervention rapide à Sèvres et dans toute la région parisienne. Service de plomberie professionnel 24h/24.
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <!-- Card 1: Intervention 30min -->
+                            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-8 text-center">
+                                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-green-100 mb-6">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-600">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-3">Intervention 30min</h3>
+                                <p class="text-gray-600 leading-relaxed">
+                                    Délai moyen d'intervention garanti dans votre secteur
+                                </p>
+                            </div>
+
+                            <!-- Card 2: 24h/24 - 7j/7 -->
+                            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-8 text-center">
+                                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-blue-100 mb-6">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-3">24h/24 - 7j/7</h3>
+                                <p class="text-gray-600 leading-relaxed">
+                                    Service d'urgence permanent, même les week-ends
+                                </p>
+                            </div>
+
+                            <!-- Card 3: 98% Satisfaits -->
+                            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-8 text-center">
+                                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-orange-100 mb-6">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-orange-600">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-3">98% Satisfaits</h3>
+                                <p class="text-gray-600 leading-relaxed">
+                                    Clients recommandent nos services de plomberie
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Section -->
+                <section id="services" class="py-20 bg-white">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-12">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                                Nos Services de Plomberie
+                            </h2>
+                            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                                Des solutions professionnelles pour tous vos besoins en plomberie
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <!-- Service Card 1 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="1.png" alt="Recherche de fuite" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                                            <circle cx="12" cy="12" r="3"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Recherche de fuite</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Détection et réparation rapide de fuites d'eau à Sèvres. Équipement professionnel pour localiser précisément l'origine du problème.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Détection sans casse</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Réparation immédiate</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Devis gratuit</span>
+                                        </li>
+                                    </ul>
+                                    <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                        Demander un devis
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Service Card 2 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="2.png" alt="Dégorgement" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                                            <path d="M12 8v8m-4-4h8"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Dégorgement</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Débouchage de canalisations, éviers, WC à Sèvres. Intervention rapide avec matériel haute pression pour tous types de bouchons.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Débouchage efficace</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Matériel professionnel</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Garantie résultat</span>
+                                        </li>
+                                    </ul>
+                                    <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                        Demander un devis
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Service Card 3 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="3.png" alt="Chauffe-eau électrique" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Chauffe-eau électrique</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Installation et remplacement de chauffe-eau électrique à Sèvres. Service complet avec garantie et mise en service.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Installation complète</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Marques reconnues</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Garantie constructeur</span>
+                                        </li>
+                                    </ul>
+                                    <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                        Demander un devis
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Service Card 4 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="4.png" alt="Réparation fuite d'eau" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Réparation fuite d'eau</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Réparation professionnelle de toutes fuites d'eau. Intervention rapide pour limiter les dégâts et restaurer votre installation.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Intervention rapide</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Réparation durable</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Prix transparent</span>
+                                        </li>
+                                    </ul>
+                                    <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                        Demander un devis
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Service Card 5 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="5.png" alt="Robinetterie" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+                                            <circle cx="12" cy="12" r="3"/>
+                                            <path d="M12 1v6m0 6v6"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Robinetterie</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Installation et remplacement de robinetterie. Large choix de modèles pour cuisine et salle de bain.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Installation professionnelle</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Large gamme disponible</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-primary mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Conseil personnalisé</span>
+                                        </li>
+                                    </ul>
+                                    <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                        Demander un devis
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Service Card 6 -->
+                            <div class="service-card bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                                <div class="relative h-48 overflow-hidden">
+                                    <img src="6.png" alt="Interventions d'urgence" class="w-full h-full object-cover">
+                                    <div class="absolute top-4 left-4 bg-white rounded-full p-3 shadow-lg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12 6 12 12 16 14"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Interventions d'urgence</h3>
+                                    <p class="text-gray-600 mb-4 leading-relaxed">
+                                        Service d'urgence plomberie 24/7. Intervention rapide en cas de fuite, dégât des eaux ou panne.
+                                    </p>
+                                    <ul class="space-y-2 mb-6">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-accent mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Disponible 24h/24</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-accent mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Intervention sous 2h</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-accent mt-1">•</span>
+                                            <span class="text-sm text-gray-700">Équipe qualifiée</span>
+                                        </li>
+                                    </ul>
+                                    <div class="space-y-3">
+                                        <button onclick="openPhoneModal()" class="block w-full bg-accent text-white text-center py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors duration-200">
+                                            Appeler maintenant
+                                        </button>
+                                        <button onclick="openQuoteModal()" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-200">
+                                            Demander un devis
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <!-- Testimonials Section -->
+                <section id="avis" class="py-20 bg-gray-50">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-12">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                                Ce Que Disent Nos Clients
+                            </h2>
+                            <p class="text-lg text-gray-600 mb-2">
+                                Plus de 1500 clients satisfaits partout en France
+                            </p>
+                            <p class="text-sm text-gray-500">
+                                ← Faites défiler pour voir plus d'avis →
+                            </p>
+                        </div>
+
+                        <div class="reviews-scroll">
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Intervention rapide pour une recherche de fuite. Plombier très professionnel et efficace.</p>
+<div><p class="font-semibold text-gray-900">Gabriel Moreau</p><p class="text-sm text-gray-500">Paris</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Excellent service pour le dégorgement de mes canalisations. Je recommande vivement.</p>
+<div><p class="font-semibold text-gray-900">Louise Bernard</p><p class="text-sm text-gray-500">Lyon</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Installation de mon chauffe-eau réalisée parfaitement. Travail soigné et prix correct.</p>
+<div><p class="font-semibold text-gray-900">Raphaël Dubois</p><p class="text-sm text-gray-500">Marseille</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Réparation de robinet effectuée en moins d'une heure. Service impeccable et ponctuel.</p>
+<div><p class="font-semibold text-gray-900">Jade Thomas</p><p class="text-sm text-gray-500">Toulouse</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Plomberie d'urgence un dimanche soir. Réactivité exceptionnelle, merci beaucoup.</p>
+<div><p class="font-semibold text-gray-900">Emma Petit</p><p class="text-sm text-gray-500">Nice</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Détection de fuite très précise grâce à leur équipement moderne. Problème résolu rapidement.</p>
+<div><p class="font-semibold text-gray-900">Léo Martin</p><p class="text-sm text-gray-500">Nantes</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Bon travail sur l'installation sanitaire. Quelques petits retards mais résultat satisfaisant.</p>
+<div><p class="font-semibold text-gray-900">Noah Rousseau</p><p class="text-sm text-gray-500">Strasbourg</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Remplacement de tuyauterie ancienne. Équipe compétente et devis respecté à la lettre.</p>
+<div><p class="font-semibold text-gray-900">Maël Girard</p><p class="text-sm text-gray-500">Bordeaux</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Débouchage rapide et efficace. Le plombier était très sympathique et explique bien.</p>
+<div><p class="font-semibold text-gray-900">Jules Leroy</p><p class="text-sm text-gray-500">Lille</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Intervention pour fuite d'eau sous évier. Tarif honnête et travail bien fait.</p>
+<div><p class="font-semibold text-gray-900">Adam Fournier</p><p class="text-sm text-gray-500">Montpellier</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Pose de robinetterie dans salle de bain neuve. Finitions parfaites et conseils utiles.</p>
+<div><p class="font-semibold text-gray-900">Rose Lambert</p><p class="text-sm text-gray-500">Reims</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Réparation WC qui fuyait depuis des semaines. Intervention soignée et propre.</p>
+<div><p class="font-semibold text-gray-900">Mia Bonnet</p><p class="text-sm text-gray-500">Grenoble</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Mise aux normes complète de la plomberie. Service complet et très professionnel.</p>
+<div><p class="font-semibold text-gray-900">Lou Mercier</p><p class="text-sm text-gray-500">Angers</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Changement de chasse d'eau et détartrage. Très satisfait du résultat final.</p>
+<div><p class="font-semibold text-gray-900">Ambre Blanc</p><p class="text-sm text-gray-500">Le Havre</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Dépannage de ballon d'eau chaude. Arrivé rapidement mais prix un peu élevé.</p>
+<div><p class="font-semibold text-gray-900">Alba Faure</p><p class="text-sm text-gray-500">Toulon</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Installation lavabo et mitigeur neuf. Travail impeccable, je recommande vivement ce plombier.</p>
+<div><p class="font-semibold text-gray-900">Liam Roux</p><p class="text-sm text-gray-500">Rennes</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Dégorgement canalisation bouchée. Service correct mais délai d'attente un peu long.</p>
+<div><p class="font-semibold text-gray-900">Romy Garnier</p><p class="text-sm text-gray-500">Caen</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Rénovation complète salle de bain. Excellent rapport qualité-prix et respect des délais.</p>
+<div><p class="font-semibold text-gray-900">Léon Simon</p><p class="text-sm text-gray-500">Dijon</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Entretien annuel chaudière et vérification plomberie. Professionnel sérieux et ponctuel.</p>
+<div><p class="font-semibold text-gray-900">Alma Dupont</p><p class="text-sm text-gray-500">Saint-Étienne</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Recherche et réparation fuite cachée. Bon diagnostic mais communication à améliorer.</p>
+<div><p class="font-semibold text-gray-900">Louis André</p><p class="text-sm text-gray-500">Brest</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Installation système d'évacuation complet. Plombier compétent et matériel de qualité.</p>
+<div><p class="font-semibold text-gray-900">Claire Lemoine</p><p class="text-sm text-gray-500">Clermont-Ferrand</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Remplacement vieux radiateurs et modification circuit eau. Prestation complète et sérieuse.</p>
+<div><p class="font-semibold text-gray-900">Hugo Morel</p><p class="text-sm text-gray-500">Tours</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Intervention d'urgence pour inondation cuisine. Réactif mais facture finale plus élevée.</p>
+<div><p class="font-semibold text-gray-900">Chloé Vincent</p><p class="text-sm text-gray-500">Aix-en-Provence</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Pose douche italienne avec évacuation sur mesure. Résultat magnifique et très fonctionnel.</p>
+<div><p class="font-semibold text-gray-900">Lucas Bertrand</p><p class="text-sm text-gray-500">Orléans</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Changement compteur d'eau et vérification totale installation. Travail minutieux et garantie offerte.</p>
+<div><p class="font-semibold text-gray-900">Manon Chevalier</p><p class="text-sm text-gray-500">Mulhouse</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Dépannage soir de fête pour évier bouché. Disponibilité remarquable et solution efficace.</p>
+<div><p class="font-semibold text-gray-900">Théo Gauthier</p><p class="text-sm text-gray-500">Rouen</p></div>
+</div>
+<div class="review-card bg-gray-50 rounded-xl p-6 shadow-md">
+<div class="flex text-yellow-400 mb-4">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<p class="text-gray-700 mb-4">Installation complète plomberie appartement neuf. Travail parfait conforme aux normes actuelles.</p>
+<div><p class="font-semibold text-gray-900">Inès Lefebvre</p><p class="text-sm text-gray-500">Villeurbanne</p></div>
+</div>                        </div>
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="bg-gray-900 text-white py-12">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                            <div>
+                                <h3 class="text-lg font-bold mb-4 text-white">Artisan Plomberie</h3>
+                                <p class="text-gray-400 text-sm leading-relaxed">
+                                    Expert en plomberie à Lyon et Sèvres. Service professionnel disponible 24h/24.
+                                </p>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-bold mb-4 text-gray-300">Nos Services</h3>
+                                <ul class="space-y-2 text-sm text-gray-400">
+                                    <li><a href="#services" class="hover:text-white transition-colors">Recherche de fuite</a></li>
+                                    <li><a href="#services" class="hover:text-white transition-colors">Dégorgement</a></li>
+                                    <li><a href="#services" class="hover:text-white transition-colors">Chauffe-eau</a></li>
+                                    <li><a href="#services" class="hover:text-white transition-colors">Robinetterie</a></li>
+                                    <li><a href="#services" class="hover:text-white transition-colors">Urgences 24/7</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-bold mb-4 text-gray-300">Zones d'intervention</h3>
+                                <ul class="space-y-2 text-sm text-gray-400">
+                                    <li>Lyon et arrondissements</li>
+                                    <li>Sèvres</li>
+                                    <li>Villeurbanne</li>
+                                    <li>Écully</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-bold mb-4 text-gray-300">Contact</h3>
+                                <ul class="space-y-3 text-sm">
+                                    <li>
+                                        <a href="tel:0478921533" class="text-secondary hover:text-white font-semibold flex items-center space-x-2 transition-colors">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                            </svg>
+                                            <span>04 78 92 15 33</span>
+                                        </a>
+                                    </li>
+                                    <li class="text-gray-400">Disponible 24h/24 - 7j/7</li>
+                                    <li>
+                                        <a href="mailto:contact@artisan-plomberie.fr" class="text-gray-400 hover:text-white transition-colors">
+                                            contact@artisan-plomberie.fr
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="border-t border-gray-800 pt-6">
+                            <div class="flex flex-col md:flex-row justify-between items-center">
+                                <p class="text-sm text-gray-500 mb-4 md:mb-0">
+                                    © 2025 Artisan Plomberie Lyon & Sèvres. Tous droits réservés.
+                                </p>
+                                <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-500">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Plombiers certifiés & assurés</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </main>
+        </div>
+    </div>
+
+    <!-- Phone Modal -->
+    <div id="phoneModal" class="modal-overlay fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50" onclick="closeModal('phoneModal', event)">
+        <div class="bg-white rounded-2xl p-8 max-w-md mx-4 shadow-2xl transform transition-all" onclick="event.stopPropagation()">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Appelez-nous</h3>
+                <p class="text-gray-600 mb-6">Service disponible 24h/24 - 7j/7</p>
+                <a href="tel:0478921533" class="inline-block bg-primary text-white px-8 py-4 rounded-lg font-bold text-2xl hover:bg-primary-hover transition-colors duration-200 mb-4">
+                    04 78 92 15 33
+                </a>
+                <p class="text-sm text-gray-500 mb-4">Appel gratuit</p>
+                <button onclick="closeModal('phoneModal')" class="text-gray-500 hover:text-gray-700 text-sm font-medium">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="modal-overlay fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50" onclick="closeModal('quoteModal', event)">
+        <div class="bg-white rounded-2xl p-8 max-w-md mx-4 shadow-2xl transform transition-all" onclick="event.stopPropagation()">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Demander un devis</h3>
+                <p class="text-gray-600 mb-6">Gratuit et sans engagement</p>
+                <div class="space-y-3 mb-6">
+                    <a href="tel:0478921533" class="block w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-hover transition-colors duration-200">
+                        📞 Appelez le 04 78 92 15 33
+                    </a>
+                    <a href="mailto:contact@artisan-plomberie.fr?subject=Demande de devis" class="block w-full bg-accent text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors duration-200">
+                        ✉️ Envoyer un email
+                    </a>
+                </div>
+                <p class="text-sm text-gray-500 mb-4">Réponse sous 24h</p>
+                <button onclick="closeModal('quoteModal')" class="text-gray-500 hover:text-gray-700 text-sm font-medium">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openPhoneModal() {
+            const modal = document.getElementById('phoneModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function openQuoteModal() {
+            const modal = document.getElementById('quoteModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(modalId, event) {
+            const modal = document.getElementById(modalId);
+            if (!event || event.target === modal || !event) {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+            }
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal('phoneModal');
+                closeModal('quoteModal');
+            }
+        });
+    </script>
+
+</body>
+</html>
